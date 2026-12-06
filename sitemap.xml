@@ -62,9 +62,15 @@
   </url>
   <url>
     <loc>https://foodpackcn.com/blog/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://foodpackcn.com/blog/huawen-pattern.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://foodpackcn.com/blog/sushi-sheet-line.html</loc>
