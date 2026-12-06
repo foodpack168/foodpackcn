@@ -67,6 +67,8 @@ a.nav-ic:hover{border-color:var(--green);background:#f4faf4}
 .section-alt{background:var(--bg-alt)}
 .section-title{font-size:30px;text-align:center;margin-bottom:10px}
 .section-title.left{text-align:left}
+/* Blog post titles are long English headlines: allow wrapping so they never clip on small screens */
+.post .section-title{overflow-wrap:break-word;line-height:1.25}
 .section-sub{text-align:center;color:var(--muted);margin-bottom:40px}
 
 /* Grids */
@@ -259,6 +261,7 @@ a.social-item:hover svg{color:var(--green)}
   .nav-ic{width:29px;height:29px}
   .nav-ic svg{width:13px;height:13px}
   .card h3{font-size:17px}
+  .post .section-title{font-size:23px;line-height:1.3}
 }
 
 /* ===== Product detail pages ===== */
